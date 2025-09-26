@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+
+  <title>Family Roles | Connected Families</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+    * {
+      margin: 0; padding: 0; box-sizing: border-box;
+    }
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: #f0f0f0;
+      min-height: 100vh;
+      display: flex; flex-direction: column;
+    }
+    header {
+      background: rgba(0,0,0,0.3);
+      backdrop-filter: blur(8px);
+      position: sticky; top: 0; z-index: 100;
+    }
+    nav {
+      max-width: 1200px;
+      margin: auto;
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 1rem 2rem;
+    }
+    .logo {
+      font-weight: 700;
+      font-size: 1.6rem;
+      letter-spacing: 2px;
+      cursor: default;
+      color: #fff;
+      text-transform: uppercase;
+      user-select: none;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 2rem;
+    }
+    nav ul li a {
+      color: #ddd;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1rem;
+      transition: color 0.3s ease;
+      position: relative;
+    }
+    nav ul li a::after {
+      content: '';
+      position: absolute;
+      width: 0;
+      height: 2px;
+      bottom: -5px;
+      left: 0;
+      background-color: #ffd54f;
+      transition: width 0.3s ease;
+    }
+    nav ul li a:hover::after,
+    nav ul li a.active::after {
+      width: 100%;
+    }
+    nav ul li a:hover {
+      color: #ffd54f;
+    }
+    main {
+      flex-grow: 1;
+      max-width: 900px;
+      margin: 3rem auto;
+      padding: 0 1.5rem;
+      background: rgba(255 255 255 / 0.05);
+      border-radius: 15px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 2rem;
+      font-size: 2.8rem;
+      font-weight: 800;
+      color: #ffd54f;
+      text-shadow: 0 0 10px #ffd54f;
+    }
+    .role {
+      background: rgba(0,0,0,0.25);
+      margin-bottom: 1.5rem;
+      padding: 1.5rem 2rem;
+      border-radius: 12px;
+      box-shadow: inset 0 0 10px rgba(255, 213, 79, 0.5);
+      transition: background 0.3s ease;
+    }
+    .role:hover {
+      background: rgba(255, 213, 79, 0.15);
+      cursor: default;
+    }
+    .role h2 {
+      color: #fff;
+      margin-bottom: 0.8rem;
+      font-weight: 700;
+      font-size: 1.8rem;
+    }
+    .role p {
+      font-weight: 500;
+      font-size: 1.1rem;
+      line-height: 1.5;
+      color: #ddd;
+    }
+    footer {
+      background: rgba(0,0,0,0.3);
+      text-align: center;
+      padding: 1rem;
+      font-weight: 500;
+      font-size: 0.9rem;
+      color: #ccc;
+      user-select: none;
+    }
+    @media (max-width: 768px) {
+      h1 { font-size: 2.2rem; }
+      .role h2 { font-size: 1.5rem; }
+      .role p { font-size: 1rem; }
+      nav ul { gap: 1rem; }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <nav>
+    <div class="logo">Connected Families</div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="family-roles.html" class="active">Family Roles</a></li>
+      <li><a href="tech-in-family.html">Tech & Family</a></li>
+      <li><a href="ai-family.html">AI & Future</a></li>
+      <li><a href="about.html">About Me</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main role="main" aria-label="Family Roles">
+  <h1>Modern Family Roles</h1>
+  
+  <section class="role" tabindex="0">
+    <h2>Mother</h2>
+    <p>Works remotely using video conferencing and manages home life with smart assistants.</p>
+  </section>
+
+  <section class="role" tabindex="0">
+    <h2>Father</h2>
+    <p>Uses health apps to track fitness and connects with family via instant messaging apps.</p>
+  </section>
+
+  <section class="role" tabindex="0">
+    <h2>Children</h2>
+    <p>Attend online classes, use tablets for learning, and share moments through social media.</p>
+  </section>
+
+  <section class="role" tabindex="0">
+    <h2>Grandparents</h2>
+    <p>Stay connected through video calls and enjoy AI-assisted home devices for safety.</p>
+  </section>
+
+  <section class="role" tabindex="0">
+    <h2>Pets</h2>
+    <p>Monitored by smart home devices ensuring their health and happiness.</p>
+  </section>
+</main>
+
+<footer>
+  &copy; 2025 Connected Families Project | Created by Amen Allah Ben Ibrahim
+</footer>
+
+</body>
+</html>
